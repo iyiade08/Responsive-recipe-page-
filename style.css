@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-inline-size: 100%;
+  display: block;
+}
+
+h1,
+h2 {
+  font-family: "Young Serif", serif;
+}
+
+h2 {
+  color: #8a4b3a;
+}
+
+p,
+ul,
+ol {
+  color: #5a4a42;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  margin: 0px;
+  padding: 0px;
+  background-color: #fff;
+  position: relative;
+  z-index: 1;
+}
+
+.container {
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  padding: 2rem;
+}
+
+@media (width > 1024px) {
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #e8ddd1;
+    z-index: -1; /* Behind everything */
+  }
+
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 10rem;
+  }
+
+  .container {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.wrapper {
+  background-color: #fff;
+  max-inline-size: ;
+}
+
+h1 {
+  text-align: center;
+}
+
+.wrapper {
+  padding: 50px;
+}
+
+.prep {
+  background-color: #fff0f5;
+  color: #5a4a42;
+}
+
+.time {
+  color: #802749;
+  padding-left: 20px;
+  margin-block-end: 20px;
+}
+
+.ingridient {
+  border-block-end: 1px solid #e9ded8;
+  margin-block-end: 20px;
+}
+
+ol ul li::marker {
+  color: #8a4b3a;
+}
+
+.instructions {
+  border-block-end: 1px solid #e9ded8;
+  margin-block-end: 20px;
+  padding-block-end: 30px;
+}
+
+.calories p {
+  margin: 0;
+}
+
+.calories {
+  display: flex;
+  justify-content: space-between;
+  border-block-end: 1px solid #e9ded8;
+  padding-block: 20px;
+  text-align: center;
+}
+
+.calo {
+  color: #8a4b3a;
+}
